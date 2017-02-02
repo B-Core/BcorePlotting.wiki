@@ -21,7 +21,36 @@ This repository houses a variety of plotting functions used for QC of bias reduc
 
 #### [gene_pcaplot](gene_pcaplot)
 #### [plotRatios](plotRatios)
+#### [assignMappingSpecs](assignMappingSpecs)
+Maps colors (To Do: also point sizes) to individual samples based on sample membership in a user-specified attribute (e.g. Treatment)
+##### Details
+Language: R  
+Required Package: NA  
+Function: NA  
+#### [assignLabelSpecs](assignLabelSpecs)
+Assign sample labels to plotting points, or map specific point types to samples based on membership in user-specified attribute.
+##### Details
+Language: R  
+Required Package: NA  
+Function: NA  
+#### [createLegend](createLegend)
+Creates legend object with colors (and shapes, if desired) mapped to appropriate user-specified attribute. Default position is top-right corner of plot, but can be adjusted.
+##### Details
+Language: R  
+Required Package: NA  
+Function: NA  
 #### [makeMDSplot](makeMDSplot)
+Takes a matrix of counts (rows = observations; columns = samples) and plots them on a 2D scatterplot that approximates the fold change between samples. Calls assignMappingSpecs, assignLabelSpecs, and createLegend
+##### Details
+Language: R  
+Required Package: limma  
+Function: plotMDS()  
+#### [setColSpecs](setColSpecs)
+Will override default clustering methods in makeHeatmap to sort columns by specific attribute.
+##### Details
+Language: R  
+Required Package: NA  
+Function: NA  
 #### [makeHeatmap](makeHeatmap)
 #### [getCidFromHeatmap](getCidFromHeatmap)
 
