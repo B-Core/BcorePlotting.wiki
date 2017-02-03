@@ -1,4 +1,4 @@
-![makeMDSplot](/uploads/9a4785c750024c1a6e72e96581e35cd8/makeMDSplot.png)
+![makeMDSplot](/uploads/dccb5abdce641b8b7ca0035d33db51eb/makeMDSplot.png)
 
 ### makeMDSPlot()
 Takes a matrix of counts (rows = observations; columns = samples) and plots them on a 2D scatterplot that approximates the fold change between samples. Calls assignMappingSpecs, assignLabelSpecs, and createLegend.
