@@ -1,4 +1,4 @@
-![](flowcharts/mappingSpecs.png)
+![](../flowcharts/mappingSpecs.png)
 
 ### AssignMappingSpecs()
 Map colors (To Do: also point sizes) to individual samples based on sample membership in a user-specified attribute (e.g. Treatment).
