@@ -1,3 +1,4 @@
+![BcorePlotting](/uploads/d0248da45d3d83701fa31c4b302f6f53/BcorePlotting.png)
 # BcorePlotting - The 50,000' View
 
 This repository houses a variety of plotting functions used for QC of bias reduction methods as well as generating visual output for investigators.  The current plotting groups are as follows:
